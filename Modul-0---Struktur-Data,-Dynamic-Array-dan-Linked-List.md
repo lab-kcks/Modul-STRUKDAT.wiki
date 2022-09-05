@@ -1,8 +1,6 @@
-## Pengantar Struktur Data
+# Pengantar Struktur Data
 
-### Struktur Data dan Kegunaannya
-
----
+## Struktur Data dan Kegunaannya
 
 Struktur data adalah sebuah manajemen data untuk menyimpan dan mengatur data secara terstruktur pada sistem komputer atau database sehingga memungkinkan pengaksesan dan pengoperasian data dengan efisien.
 
@@ -15,17 +13,13 @@ Dalam melakukan penyusunan data terdapat dua istilah yang biasanya sering dideng
 
 Dengan mempelajari struktur data akan membantu kita dalam menyatukan banyak element data secara efektif dan efisien. Serta, struktur data juga dapat mempengaruhi ketepatan algoritma suatu pemrograman.
 
-### Apa itu ****Abstract Data Type (ADT)**** ?
-
----
+## Apa itu ****Abstract Data Type (ADT)**** ?
 
 Abstract Data Type atau yang biasa disingkat ADT merupakan tipe (atau kelas) untuk objek yang perilakunya ditentukan oleh sekumpulan nilai dan sekumpulan operasi. Definisi ADT hanya menyebutkan operasi apa yang akan dilakukan tetapi tidak menjelaskan bagaimana operasi ini akan diimpelementasikan. Hal itu tidak menentukan bagaimana data akan diatur dalam memori dan algoritma apa yang akan digunakan untuk mengimplementasikan operasi. Ini disebut "abstrak" karena memberikan tampilan yang tidak bergantung pada implementasi.
 
 Sebagai contoh dari penggunaan ADT yaitu integer. Integer merupakan ADT yang mempunyai nilai-nilai seperti …,-1,0,1,… dan beberapa operasi seperti penambahan, pengurangan, perkalian, pembagian, dan lainnya. Pengguna tidak harus mengetahui bagaimana tipe data integer diimplementasikan tetapi hanya mengetahui apa yang dapat dilakukan oleh integer.
 
-### ADT vs Struktur Data
-
----
+## ADT vs Struktur Data
 
 <table>
 <thead>
@@ -80,9 +74,7 @@ Sebagai contoh dari penggunaan ADT yaitu integer. Integer merupakan ADT yang mem
 </table>
 
 
-### Jenis-Jenis Strukur Data
-
----
+## Jenis-Jenis Strukur Data
 
 Pada umumnya, struktur data dapat dibedakan berdasarkan bentuk penyimpanannya. Struktur data dikelompokkan menjadi dua jenis, yaitu Struktur Data Linear dan Struktur Data Non-Linear.
 
@@ -136,9 +128,7 @@ Perbedaan antara Struktur Data Linear dan Non-Linear:
 </tbody>
 </table>
 
-### Notasi Big-O
-
----
+## Notasi Big-O
 
 “Big-O” menggambarkan tingkat kompleksitas suatu sistem. Notasi ini digunakan untuk mengukur lama waktu proses (*runtime*) pada suatu algoritma. Faktor yang memengaruhi “Big-O” diidentifikasi berdasarkan tingkat pertumbuhan data/input yang dinotasikan dengan *N*.
 Berikut grafik kompleksitas “Big-O”.
