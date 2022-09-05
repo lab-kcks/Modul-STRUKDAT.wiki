@@ -10,7 +10,7 @@ Pengimplementasian dynamic array biasanya menggunakan static array dengan ukuran
 
 Contohnya, ukuran awal array adalah 4 dan sudah diisi sebanyak 4 elemen. Ketika hendak mengisi elemen ke-5 dengan nilai 6, maka ukuran array akan bertambah dua kali lipat dari ukuran awal kemudian menyalin data yang ada di array awal ke array yang baru lalu memasukkan elemen ke-5. 
 
-[GAMBAR]
+<img src="https://user-images.githubusercontent.com/80623591/188459146-928f7adc-e5d4-4f51-9deb-4f40ddff9605.png" alt="dynamic array" width="50%">
 
 - ***Logical Size*** merupakan area array yang dapat diakses.
 - ***Capacity*** merupakan ukuran array yang sebenarnya. Area diluar logical size seharusnya tidak dapat diakses.
