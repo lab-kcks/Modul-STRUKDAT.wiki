@@ -4,7 +4,7 @@
 
 Struktur data adalah sebuah manajemen data untuk menyimpan dan mengatur data secara terstruktur pada sistem komputer atau database sehingga memungkinkan pengaksesan dan pengoperasian data dengan efisien.
 
-[GAMBAR]
+<img src="https://user-images.githubusercontent.com/80623591/188458753-a338d822-7fb3-4312-bd73-24bf019644f1.png" alt="Linked list" width="60%">
 
 Dalam melakukan penyusunan data terdapat dua istilah yang biasanya sering didengar yaitu node dan indeks. Berikut ini merupakan penjelasan mengenai kedua istilah tersebut.
 
@@ -132,7 +132,7 @@ Perbedaan antara Struktur Data Linear dan Non-Linear:
 “Big-O” menggambarkan tingkat kompleksitas suatu sistem. Notasi ini digunakan untuk mengukur lama waktu proses (*runtime*) pada suatu algoritma. Faktor yang memengaruhi “Big-O” diidentifikasi berdasarkan tingkat pertumbuhan data/input yang dinotasikan dengan *N*.
 Berikut grafik kompleksitas “Big-O”.
 
-[GAMBAR]
+<img src="https://user-images.githubusercontent.com/80623591/188458362-58f03acf-26c9-4a56-98dd-b23002b07a09.png" alt="Grafik kompleksitas Big-O" width="60%">
 
 <table>
 <thead>
