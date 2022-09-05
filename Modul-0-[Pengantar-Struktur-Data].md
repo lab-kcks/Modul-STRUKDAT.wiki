@@ -85,9 +85,8 @@ Pada umumnya, struktur data dapat dibedakan berdasarkan bentuk penyimpanannya. S
 - Struktur Data Non-Linear
     
     Dalam suatu struktur data, apabila elemen data tidak tersusun secara berurutan atau linear disebut **struktur data non-linear**. Struktur data non-linier lebih kompleks diimplementasikan dibandingkan dengan struktur data linear. Contohnya adalah tree dan graph.
-### Struktur Data Linear vs Struktur Data Non-Linear
 
----
+## Struktur Data Linear vs Struktur Data Non-Linear
 
 Perbedaan antara Struktur Data Linear dan Non-Linear:
 
