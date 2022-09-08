@@ -1,6 +1,5 @@
 # Soal Latihan
 Referensi: https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Soal-Latihan)
-
 ## Soal 1 (Linked List)
 Implementasikanlah fungsi baru bernama `forEachElement` untuk Linked List (bisa diterapkan pada Singly Linked List atau Doubly Linked List). Fungsi `forEachElement` akan berfungsi layaknya iterator (mengiterasi) untuk setiap elemen dari awal hingga akhir pada `Linked List` yang mana setiap elemennya dikenakan operasi/fungsi lain untuk tujuan tertentu.
 
