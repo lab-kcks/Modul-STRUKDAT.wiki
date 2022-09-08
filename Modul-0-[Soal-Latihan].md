@@ -55,8 +55,8 @@ int main()
 ```
 
 Selain itu, ujilah fungsi `forEachElement` yang kamu buat dengan beberapa fungsi berikut:
-* reverseEach -- yakni untuk membalikkan (reverse) setiap bilangan.
-* sumDigit -- yakni mengganti elemen dengan penjumlahan semua digit setiap bilangan.
+* `reverseEach` -- yakni untuk membalikkan (reverse) setiap bilangan.
+* `sumDigit` -- yakni mengganti elemen dengan penjumlahan semua digit setiap bilangan.
 
 ## Soal 2 (Dynamic Array)
 Buatlah implementasi fungsi `dArray_insertAt` dan `dArray_removeAt` yang berguna untuk memasukkan elemen baru pada posisi yang diinginkan dan menghapus elemen pada posisi yang diinginkan. Prototipe fungsinya seperti berikut.
