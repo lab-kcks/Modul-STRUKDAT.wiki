@@ -8,6 +8,7 @@
     - Pengantar struktur data
     - Dynamic Array
     - Linked List
+    - Soal-Latihan
 - **Modul 1 - Struktur Data Linear**
 - **Modul 2 - Binary Search Tree**
 - **Modul 3 - Self Balancing BST dan AVL-Tree**
