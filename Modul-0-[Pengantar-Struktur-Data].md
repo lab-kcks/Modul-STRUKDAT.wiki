@@ -63,7 +63,7 @@ Sebagai contoh dari penggunaan ADT yaitu integer. Integer merupakan ADT yang mem
 <tr>
 <td>7</td>
 <td>Menggunakan class</td>
-<td>Menggunakan structure</td>
+<td>Menggunakan struct</td>
 </tr>
 <tr>
 <td>8</td>
