@@ -10,7 +10,7 @@
 
 Queue adalah struktur data linear yang mengikuti prinsip FIFO. Pada queue, elemen pertama yang dimasukkan adalah elemen pertama yang dapat dikeluarkan. Setiap elemen pada queue selalu ditambahkan dari bagian belakang dan dikeluarkan dari bagian depan. Contoh penerapan dari queue dalam kehidupan sehari-hari adalah proses pengecekan STNK untuk keluar dari gerbang ITS :D.
 
-![Contoh Queue](/images/contoh-queue-basic.png)
+![contoh-queue-basic](https://user-images.githubusercontent.com/81663790/189251339-95e59d14-a6d6-487d-ad79-97e7e3df7503.png)
 
 ## Aplikasi Queue
 
