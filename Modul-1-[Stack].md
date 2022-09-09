@@ -48,7 +48,7 @@ Salah satu contoh penerapan dari stack adalah `mengubah notasi infix menjadi pos
 
 ## Implementasi ADT Stack (Linked List Based)
 
-[Kode Lengkap Dapat Dilihat Disini](./google.com)
+[Kode Lengkap Dapat Dilihat Disini](https://github.com/lab-kcks/Modul-STRUKDAT/blob/main/C/Modul%201%20-%20Struktur%20Data%20Linear/stack.c)
 
 Implentasi stack dapat dilakukan dengan menggunakan Singly Linked List dengan mengubah head pada Singly Linked List menjadi Top.
 
