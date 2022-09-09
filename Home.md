@@ -10,6 +10,10 @@
     - Linked List
     - Soal-Latihan
 - **Modul 1 - Struktur Data Linear**
+    - Stack
+    - Queue
+    - Deque (Double-Ended Queue)
+    - Priority Queue (L. List)
 - **Modul 2 - Binary Search Tree**
 - **Modul 3 - Self Balancing BST dan AVL-Tree**
 - **Modul 4 - C++ Standard-Template Library dan Pengenalan Graf**
