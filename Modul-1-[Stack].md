@@ -9,7 +9,7 @@
 
 Stack adalah struktur data dinamis yang mengikuti prinsip `LIFO`. Pada stack, elemen yang terakhir masuk ke dalam stack adalah elemen pertama yang dapat dihapus. Contoh implementasi stack dalam kehidupan sehari-hari adalah tumpukan kursi.
 
-![Contoh Stack](/images/contoh-stack-basic.jpg)
+![contoh-stack-basic](https://user-images.githubusercontent.com/81663790/189251266-7b2226ca-4555-4d26-be74-21838bc58c99.jpg)
 
 <!-- ## Operasi Dasar
 
