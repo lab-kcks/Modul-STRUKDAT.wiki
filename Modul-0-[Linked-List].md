@@ -229,7 +229,7 @@ Dalam implementasinya, kompleksitas waktunya yaitu:
   >     - Cukup melakukan **pushBack** dan selesai.
   > 3. **Kasus 3: index berada di tengah**
   >     - Buat node baru.
-  >     - Dengan bantuan variabel temp, lakukan penelusuran hingga mencapai posisi node berada pada index1.
+  >     - Dengan bantuan variabel temp, lakukan penelusuran hingga mencapai posisi node berada pada index -1.
   >     - Arahkan next dari node baru menuju node selanjutnya dari node terakhir hasil penelusuran.
   >     - Sambungkan node hasil penelusuran menuju node baru.
         
