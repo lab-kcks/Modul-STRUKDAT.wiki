@@ -136,7 +136,7 @@ Dalam implementasinya, kompleksitas waktunya yaitu:
 | isEmpty | Memeriksa apakah list kosong. | O(1) |
 |  |  |  |
     
-- Struktur SinglyList
+- Representasi Node
         
     > Node direprsentasikan oleh struct bernama SListNode yang menyimpan variabel data bertipe int dan referensi kepada node selanjutnya next.
    > 
