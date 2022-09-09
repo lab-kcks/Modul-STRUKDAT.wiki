@@ -18,7 +18,7 @@ Queue biasa digunakan pada `BFS (Breadth First Search) Graph Traversal` yang nan
 
 ## Implementasi ADT Queue (Linked List Based)
 
-[Kode Lengkap Dapat Dilihat Disini](./google.com)
+[Kode Lengkap Dapat Dilihat Disini](https://github.com/lab-kcks/Modul-STRUKDAT/blob/main/C/Modul%201%20-%20Struktur%20Data%20Linear/queue.c)
 
 Implementasi queue dapat dilakukan dengan menggunakan Singly Linked List dengan menggunakan pointer `rear` untuk menunjukkan node paling belakang dan `front` untuk menunjukkan node terdepan.
 
