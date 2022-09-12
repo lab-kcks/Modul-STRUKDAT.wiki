@@ -13,6 +13,7 @@ Modul 1
 
 * [Stack](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BStack%5D)
 * [Queue](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BQueue%5D)
+* [Deque](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BDeque%5D)
 * [Priority Queue](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BPriority-Queue%5D)
 
 Modul 2
