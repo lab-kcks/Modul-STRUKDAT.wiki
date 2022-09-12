@@ -22,7 +22,7 @@ Kompleksitas waktu semua operasi dilakukan secara konstan O(1).
 Deque umumnya digunakan untuk menyelesaikan problem dengan karakteristik Sliding Window. Pada problem Sliding Window, kita perlu untuk menghapus data dari depan dan belakang queue. Contoh problem Sliding Window adalah mencari nilai maksimum dari seluruh subarray dengan size tertentu.
 
 ## Implementasi ADT : `Deque`
-[Link Implementasi Lengkap `Deque` dapat dilihat disini](./google.com)
+[Link Implementasi Lengkap `Deque` dapat dilihat disini](https://github.com/lab-kcks/Modul-STRUKDAT/blob/main/C/Modul%201%20-%20Struktur%20Data%20Linear/deque.c)
 
 ![Contoh Deque](https://user-images.githubusercontent.com/83171211/189658945-13029da9-a032-4498-9637-0fd77248d3ac.png)
 
