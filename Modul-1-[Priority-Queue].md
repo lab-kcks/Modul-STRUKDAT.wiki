@@ -26,7 +26,7 @@ Priotiry Queue digunakan dalam menyelesaikan beberapa permasalahan sebagai berik
 ** **
 
 ## Implementasi ADT : *`PriorityQueue`*
-[Link Implementasi Lengkap `PriorityQueue` dapat dilihat disini](./google.com)
+[Link Implementasi Lengkap `PriorityQueue` dapat dilihat disini](https://github.com/lab-kcks/Modul-STRUKDAT/blob/main/C/Modul%201%20-%20Struktur%20Data%20Linear/priority_queue.c)
 
 Implementasi yang disajikan disini adalah implementasi Min-Priority Queue, yakni memprioritaskan bilangan terkecil.
 
