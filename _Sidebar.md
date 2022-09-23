@@ -15,6 +15,7 @@ Modul 1
 * [Queue](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BQueue%5D)
 * [Deque](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BDeque%5D)
 * [Priority Queue](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BPriority-Queue%5D)
+* [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BSoal-Latihan%5D)
 
 Modul 2
 
