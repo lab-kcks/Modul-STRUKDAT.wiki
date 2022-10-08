@@ -21,6 +21,7 @@ Modul 2
 
 * [Pengenalan Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-2-%5BPengenalan-Tree%5D)
 * [Binary Search Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-2-%5BBinary-Search-Tree%5D)
+* [Traversal BST](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-2-%5BTraversal-BST%5D)
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-2-%5BSoal-Latihan%5D)
 
 Modul 3
