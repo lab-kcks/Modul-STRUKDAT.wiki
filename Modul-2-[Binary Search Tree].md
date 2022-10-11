@@ -1,9 +1,9 @@
 ## Pengertian Binary Search Tree
 Binary Search Tree adalah struktur data pohon biner berbasis node yang memiliki properti sebagai berikut :
 
-- Subpohon kiri dari sebuah node hanya berisi node dengan data/key yang lebih kecil dari kunci node.
-- Subpohon kanan dari sebuah node hanya berisi node dengan data/key lebih besar dari kunci node.
-- Subpohon kiri dan kanan masing-masing juga harus berupa **binary search tree**.
+- Subtree kiri dari sebuah node hanya berisi node dengan data/key yang lebih kecil dari kunci node.
+- Subtree kanan dari sebuah node hanya berisi node dengan data/key lebih besar dari kunci node.
+- Subtree kiri dan kanan masing-masing juga harus berupa **binary search tree**.
 
 ![Binary Search Tree](img/m2-binary-search-tree.png)
 >Sumber Gambar : https://courses.engr.illinois.edu/cs225/fa2022/assets/notes/bst/bsttreetraversal.png (dengan perubahan)
