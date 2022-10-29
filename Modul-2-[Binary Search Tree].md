@@ -126,7 +126,7 @@ Pada kondisi ini, node akan langsung dihapus
 
 Setelah node dihapus, maka child akan diposisikan pada node yang telah dihapus.
 
-![Contoh remove one child](img\m2-bst-onechildremove.png)
+![Contoh remove one child](img\m2-bst-satuchildremove.png)
 
 > Sumber gambar : https://courses.engr.illinois.edu/cs225/fa2022/assets/notes/bst/onechildremove.png
 
