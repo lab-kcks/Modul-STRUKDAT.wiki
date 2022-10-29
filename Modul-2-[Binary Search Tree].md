@@ -126,7 +126,7 @@ Pada kondisi ini, node akan langsung dihapus
 
 Setelah node dihapus, maka child akan diposisikan pada node yang telah dihapus.
 
-![Contoh remove one child](img/m2-bst-onechildremove.png)
+![Contoh remove one child](img\m2-bst-onechildremove.png)
 
 > Sumber gambar : https://courses.engr.illinois.edu/cs225/fa2022/assets/notes/bst/onechildremove.png
 
@@ -134,7 +134,7 @@ Setelah node dihapus, maka child akan diposisikan pada node yang telah dihapus.
 
 Sebelum node dihapus, maka akan dilakukan pencarian node terkecil dari subTree kanan child, kemudian akan dilakukan pertukaran. Setelah itu, dilakukan penghapusan node.
 
-![Contoh remove two child](img/m2-bst-remove2child.png)
+![Contoh remove two child](img/m2-bst-twochildremove.png)
 
 ##### Primary Function
 ```cpp
