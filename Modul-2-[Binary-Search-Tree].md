@@ -187,7 +187,7 @@ BSTNode* __findMinNode(BSTNode *node) {
 ```
 
 ## Skewed Tree
-Jika urutan insertion tree yang dilakukan adalah 1, 2, 3, 4, 5, 6, 7, maka bentuk tree akan seperti gambar di bawah, dan ini dinamakan Skewed Tree
+Jika urutan insertion tree yang dilakukan adalah 5,4,3,2,1 maka bentuk tree akan seperti gambar di bawah, dan ini dinamakan Skewed Tree
 
 ![Skewed Tree](img/m2-skewed-tree.png)
 
