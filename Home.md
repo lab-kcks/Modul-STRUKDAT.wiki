@@ -15,6 +15,10 @@
     - Deque (Double-Ended Queue)
     - Priority Queue (L. List)
 - **Modul 2 - Binary Search Tree**
+    - Tree
+    - Binary Search Tree (BST)
 - **Modul 3 - Self Balancing BST dan AVL-Tree**
+    - Pengenalan Self-Balancing Tree
+    - AVL Tree
 - **Modul 4 - C++ Standard-Template Library dan Pengenalan Graf**
 - **Modul 5 - Aplikasi Graf**
