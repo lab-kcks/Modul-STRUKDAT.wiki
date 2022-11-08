@@ -26,6 +26,9 @@ Modul 2
 
 Modul 3
 
+* [Self-Balancing Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BSelf-Balancing-BST%5D)
+* [Self-Balancing Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BAVL-Tree%5D)
+
 Modul 4
 
 Modul 5
