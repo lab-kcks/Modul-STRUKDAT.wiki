@@ -23,4 +23,6 @@
 - **Modul 4 - C++ Standard-Template Library dan Pengenalan Graf**
     - Pengantar C++
     - Standard Template Library (STL)
+    - Pengenalan Graf
+    - Traversal Graf
 - **Modul 5 - Aplikasi Graf**
