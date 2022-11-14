@@ -31,5 +31,6 @@ Modul 3
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BSoal-Latihan%5D)
 
 Modul 4
+* [Pengantar C++](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BPengantar-Cpp%5D)
 
 Modul 5
