@@ -32,5 +32,6 @@ Modul 3
 
 Modul 4
 * [Pengantar C++](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BPengantar-Cpp%5D)
+* [Standard Template Library](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BStandard-Template-Library%5D)
 
 Modul 5
