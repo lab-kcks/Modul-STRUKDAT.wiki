@@ -21,4 +21,6 @@
     - Pengenalan Self-Balancing Tree
     - AVL Tree
 - **Modul 4 - C++ Standard-Template Library dan Pengenalan Graf**
+    - Pengantar C++
+    - Standard Template Library (STL)
 - **Modul 5 - Aplikasi Graf**
