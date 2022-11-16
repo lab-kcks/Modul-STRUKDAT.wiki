@@ -5,3 +5,9 @@ Soal latihan Vector-Erase dapat diakses pada link [berikut](https://www.hackerra
 
 ### Soal 2 - Sets-STL
 Soal latihan Sets-STL dapat diakses pada link [berikut](https://www.hackerrank.com/challenges/cpp-sets/problem).
+
+### Soal 3 - Deque-STL
+Soal latihan Deque-STL dapat diakses pada link [berikut](https://www.hackerrank.com/challenges/deque-stl/problem).
+
+### Soal 4 - Maps-STL
+Soal latihan Maps-STL dapat diakses pada link [berikut](https://www.hackerrank.com/challenges/cpp-maps/problem).
