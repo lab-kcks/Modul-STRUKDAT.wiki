@@ -14,13 +14,14 @@ Cin untuk standard input dan Cout untuk standard output.
 Perhatikan potongan program berikut
 ```cpp
 #include <iostream>
+using namespace std;
  
 int main() {
     int a;
  
-    std::cout << "Masukkan angka: ";
-    std::cin >> a;
-    std::cout << "Ini outputnya: " << a;
+    cout << "Masukkan angka: ";
+    cin >> a;
+    cout << "Ini outputnya: " << a;
  
     return 0;
 }
