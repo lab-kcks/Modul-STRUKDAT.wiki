@@ -38,3 +38,4 @@ Modul 4
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BSoal-Latihan%5D)
 
 Modul 5
+* [Minimum Spanning Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-5-%5BMinimum-Spanning-Tree%5D)
