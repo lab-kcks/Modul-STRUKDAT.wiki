@@ -18,9 +18,6 @@ Untuk mengimplementasikan MST, terdapat 2 algoritma yaitu *Prim's Algoritm* dan 
 
 *Prim's Algorithm* adalah algoritma greedy untuk mencari MST. Dalam Prim, kita mulai spanning tree dari posisi awal, yaitu pada edge yang paling kecil, lalu akan menambah edge yang terikat pada spanning tree yang sedang bertumbuh.
 
-
-Prim’s Algorithm also use Greedy approach to find the minimum spanning tree. In Prim’s Algorithm we grow the spanning tree from a starting position. Unlike an edge in Kruskal's, we add vertex to the growing spanning tree in Prim's.
-
 Langkah Algoritma :
 - Ambil node dari tree (biasanya node pertama)
 - Temukan semua edge yang menghubungkan tree ke node baru, temukan minimumnya dan tambahkan ke MST dengan catatan, edge tersebut tidak membuat cycle pada MST yang sedang dibentuk 
@@ -98,5 +95,6 @@ Penjelasan kode :
 - Cetak MST
 
 ## Referensi
+- https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree)
 - https://www.geeksforgeeks.org/prims-minimum-spanning-tree-mst-greedy-algo-5/
 - https://www.programiz.com/dsa/prim-algorithm
