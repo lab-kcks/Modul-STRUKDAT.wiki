@@ -39,3 +39,4 @@ Modul 4
 
 Modul 5
 * [Minimum Spanning Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-5-%5BMinimum-Spanning-Tree%5D)
+* [Shortest Path](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-5-%5BShortest-Path%5D)

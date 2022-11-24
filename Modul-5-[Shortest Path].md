@@ -12,10 +12,75 @@ Semisal semua edge memiliki weight yang sama (misal 1), atau bentuk graphnya itu
 
 ## Dijkstra's Algorithm
 
+Langkah algoritma : 
+- Buat sebuah sptSet (shortest path tree set)
+- Tetapkan nilai jarak ke semua node dalam graph. Inisialisasi semua nilai sebagai INFINITE. Ubah nilai jarak untuk node awal menjadi 0
+- Ketika sptSet belum menyertakan semua node : 
+    - Ambil node (misal, u) yang belum disertakan kedalam sptSet dan memiliki nilai jarak yang minimum
+    - Masukkan node u kedalam sptSet
+    - Ubah jarak dari semua node terdekat. Untuk mengubah nilai jarak, iterasi semua node: <br> 
+    (Untuk setiap node (misal v), jika jumlah dari nilai jarak dari sumber ke node u ditambah dengan weight dari edge node u dan v, jika kurang dari nilai jarak sumber ke node v, update nilai jarak v)
 
+Berikut adalah ilustrasi dijkstra
 
 ![](img/m5-D.png)
 > Sumber gambar: [researchgate.com](https://www.researchgate.net/figure/a-Network-topology-b-Steps-of-Dijkstra-algorithm_fig1_271518595)
+
+Ket : INF adalah infinite (tak hingga)
+
+![](img/m5-D2.png)
+
+## Implementasi SPT Dijkstra's Algorithm
+
+fungsi minDistance
+```
+int minDistance(int dist[], bool sptSet[])
+{
+    int min = INT_MAX, min_index;
+
+    for (int v = 0; v < V; v++)
+        if (sptSet[v] == false && dist[v] <= min)
+            min = dist[v], min_index = v;
+
+    // return node yang belum dimasukkan ke SPT dan bernilai minimum
+    return min_index;
+}
+```
+
+fungsi utama
+```
+void dijkstra(int graph[V][V], int src)
+{
+    // array output, dist[i] akan mengandung
+    // jarak dari src ke i
+    int dist[V];
+
+    // akan true jika node sudah masuk ke SPT atau jarak
+    // minimum dari src ke i sudah final
+    bool sptSet[V];
+
+    // inisialisasi
+    for (int i = 0; i < V; i++)
+        dist[i] = INT_MAX, sptSet[i] = false;
+
+    // jarak dari node src ke src itu sendiri adalah 0
+    dist[src] = 0;
+
+    // shortest path utk tiap node
+    for (int count = 0; count < V - 1; count++)
+    {
+        int u = minDistance(dist, sptSet);
+        sptSet[u] = true;
+
+        // ubah value jarak berdasarkan node u 
+        for (int v = 0; v < V; v++)
+            if (!sptSet[v] && graph[u][v] && dist[u] != INT_MAX && dist[u] + graph[u][v] < dist[v])
+                dist[v] = dist[u] + graph[u][v];
+    }
+
+    printSolution(dist);
+}
+```
 
 ## Referensi
 - https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Shortest-Path)

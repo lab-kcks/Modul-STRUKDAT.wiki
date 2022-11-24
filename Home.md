@@ -26,3 +26,5 @@
     - Pengenalan Graf
     - Traversal Graf
 - **Modul 5 - Aplikasi Graf**
+    - Minimum Spanning Tree
+    - Shortest Path
