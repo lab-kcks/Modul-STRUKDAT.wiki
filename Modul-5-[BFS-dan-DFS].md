@@ -4,7 +4,7 @@
 
 Pada BFS, penelusuran node pada graf dilakukan lapis demi lapis. Semakin dekat suatu node dengan node awal, node tersebut akan dikunjungi terlebih dahulu.
 
-![image_2022-11-25_004159744.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dd5774f0-bf0f-42c0-86ed-1de7595db512/image_2022-11-25_004159744.png)
+![BFS](https://i.imgur.com/ulYNC7I.png)
 
 Penjelasan Gambar:
 
