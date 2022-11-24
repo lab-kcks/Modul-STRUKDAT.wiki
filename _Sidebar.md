@@ -38,5 +38,6 @@ Modul 4
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BSoal-Latihan%5D)
 
 Modul 5
+* [BFS dan DFS](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-5-%5BBFS-dan-DFS%5D)
 * [Minimum Spanning Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-5-%5BMinimum-Spanning-Tree%5D)
 * [Shortest Path](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-5-%5BShortest-Path%5D)
