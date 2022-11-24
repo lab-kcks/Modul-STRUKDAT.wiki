@@ -44,7 +44,7 @@ void BFS(int s){
 
 Pada DFS, penelusuran node pada graf dilakukan dengan cara mengunjungi node secara rekursif (mengunjungi nodes tetangga yang belum dikunjungi) dan backtracking (mundur jika tidak ada nodes tetangga yang belum dikunjungi). Untuk lebih sederhananya adalah DFS akan bergerak maju terus, sampai pada saat tidak ada tetangga yang belum dikunjungi, maka akan mundur sekali untuk mencari nodes tetangga yang belum dikunjungi. DFS akan melakukan hal tersebut sampai semua nodes telah dikunjungi.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/23d640f9-3b49-4f50-86af-636e5dd455c8/Untitled.png)
+![DFS](https://i.imgur.com/r8bEUkO.png)
 
 Penjelasan Gambar:
 
@@ -56,17 +56,19 @@ Disini DFS menggunakan **************rekursi************** ************fungsi***
 
 ```cpp
 void DFS(int cur){
-		cout << cur << ' ';
+	cout << cur << ' ';
 
-		for(i = 0; i < adj[cur].size(); i++){
-						if(!visited[adj[cur][i]]){
-								visited[adj[cur][i]] = 1;  //menandai node yang akan dikunjungi
-								DFS(adj[cur][i]);  //memasukan node yang akan dikunjungi ke dalam queue
+	for(i = 0; i < adj[cur].size(); i++){
+		if(!visited[adj[cur][i]]){
+			visited[adj[cur][i]] = 1;  //menandai node yang akan dikunjungi
+			DFS(adj[cur][i]);  //memasukan node yang akan dikunjungi ke dalam queue
+		}
+	}
 }
 
 void DFS_init(int s){
-		visited[s] = 1;  //menandai node pertama sebagai telah dikunjungi
-		DFS(s);
+	visited[s] = 1;  //menandai node pertama sebagai telah dikunjungi
+	DFS(s);
 }
 ```
 
