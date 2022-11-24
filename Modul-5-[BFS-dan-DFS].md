@@ -21,22 +21,22 @@ Dalam pemrograman C++, BFS biasa diimplementasikan dengan STL *******queue******
 
 ```cpp
 void BFS(int s){
-		queue<int> bfs;
-		visited[s] = 1; //menandai node pertama sebagai telah dikunjungi
-		bfs.push(s);
+	queue<int> bfs;
+	visited[s] = 1; //menandai node pertama sebagai telah dikunjungi
+	bfs.push(s);
 
-		while(!bfs.empty()){
-				int cur = bfs.top();
-				cout << cur << ' ';
-				bfs.pop(); //menghapus node yang sedang dikunjungi dari dalam queue
+	while(!bfs.empty()){
+		int cur = bfs.top();
+		cout << cur << ' ';
+		bfs.pop(); //menghapus node yang sedang dikunjungi dari dalam queue
 				
-				for(i = 0; i < adj[cur].size(); i++){
-						if(!visited[adj[cur][i]]){
-								visited[adj[cur][i]] = 1;  //menandai node yang akan dikunjungi
-								bfs.push(adj[cur][i]);  //memasukan node yang akan dikunjungi ke dalam queue
-						}
-				}
+		for(i = 0; i < adj[cur].size(); i++){
+			if(!visited[adj[cur][i]]){
+				visited[adj[cur][i]] = 1;  //menandai node yang akan dikunjungi
+				bfs.push(adj[cur][i]);  //memasukan node yang akan dikunjungi ke dalam queue
+			}
 		}
+	}
 }
 ```
 
