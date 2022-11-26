@@ -33,7 +33,7 @@ Ket : INF adalah infinite (tak hingga)
 ## Implementasi SPT Dijkstra's Algorithm
 
 fungsi minDistance
-```
+```cpp
 int minDistance(int dist[], bool sptSet[])
 {
     int min = INT_MAX, min_index;
@@ -48,7 +48,7 @@ int minDistance(int dist[], bool sptSet[])
 ```
 
 fungsi utama
-```
+```cpp
 void dijkstra(int graph[V][V], int src)
 {
     // array output, dist[i] akan mengandung

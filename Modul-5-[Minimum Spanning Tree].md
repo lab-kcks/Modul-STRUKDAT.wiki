@@ -29,7 +29,7 @@ Langkah Algoritma :
 ## Implementasi MST Prim's Algorithm
 
 Fungsi minKey
-```
+```cpp
 int minKey(int key[], bool mstSet[])
 {
     // Initialize min value
@@ -41,7 +41,7 @@ int minKey(int key[], bool mstSet[])
 
     return min_index;
 }
-```
+``` 
 Penjelasan kode : 
 - Inisialisasi variabel `min` dan `min_index`
 - Lakukan loop untuk setiap edge
@@ -50,7 +50,7 @@ Penjelasan kode :
 - Kembalikan node yang belum dimasukkan ke MST dan memiliki key yang paling rendah
 
 Fungsi utama adalah sebagai berikut
-```
+```cpp
 void primMST(int graph[V][V])
 {
     int parent[V];
