@@ -13,7 +13,7 @@ Dalam melakukan penyusunan data terdapat dua istilah yang biasanya sering dideng
 
 Dengan mempelajari struktur data akan membantu kita dalam menyatukan banyak element data secara efektif dan efisien. Serta, struktur data juga dapat mempengaruhi ketepatan algoritma suatu pemrograman.
 
-## Apa itu ****Abstract Data Type (ADT)**** ?
+## Apa itu \***\*Abstract Data Type (ADT)\*\*** ?
 
 Abstract Data Type atau yang biasa disingkat ADT merupakan tipe (atau kelas) untuk objek yang perilakunya ditentukan oleh sekumpulan nilai dan sekumpulan operasi. Definisi ADT hanya menyebutkan operasi apa yang akan dilakukan tetapi tidak menjelaskan bagaimana operasi ini akan diimpelementasikan. Hal itu tidak menentukan bagaimana data akan diatur dalam memori dan algoritma apa yang akan digunakan untuk mengimplementasikan operasi. Ini disebut "abstrak" karena memberikan tampilan yang tidak bergantung pada implementasi.
 
@@ -73,18 +73,14 @@ Sebagai contoh dari penggunaan ADT yaitu integer. Integer merupakan ADT yang mem
 </tbody>
 </table>
 
-
 ## Jenis-Jenis Strukur Data
 
 Pada umumnya, struktur data dapat dibedakan berdasarkan bentuk penyimpanannya. Struktur data dikelompokkan menjadi dua jenis, yaitu Struktur Data Linear dan Struktur Data Non-Linear.
 
 - Struktur Data Linear
-    
-    Dalam suatu struktur data, apabila elemen data disusun secara berurutan atau linier dimana setiap elemen melekat pada sebelumnya dan berikutnya berdekatan disebut **struktur data linear**. Struktur data linier lebih mudah diimplementasikan, hal tersebut dikarenakan memori komputer diatur secara linier. Contoh dari struktur data linear adalah array, stack, queue, linked list, dan lainnya.
-    
+  Dalam suatu struktur data, apabila elemen data disusun secara berurutan atau linier dimana setiap elemen melekat pada sebelumnya dan berikutnya berdekatan disebut **struktur data linear**. Struktur data linier lebih mudah diimplementasikan, hal tersebut dikarenakan memori komputer diatur secara linier. Contoh dari struktur data linear adalah array, stack, queue, linked list, dan lainnya.
 - Struktur Data Non-Linear
-    
-    Dalam suatu struktur data, apabila elemen data tidak tersusun secara berurutan atau linear disebut **struktur data non-linear**. Struktur data non-linier lebih kompleks diimplementasikan dibandingkan dengan struktur data linear. Contohnya adalah tree dan graph.
+  Dalam suatu struktur data, apabila elemen data tidak tersusun secara berurutan atau linear disebut **struktur data non-linear**. Struktur data non-linier lebih kompleks diimplementasikan dibandingkan dengan struktur data linear. Contohnya adalah tree dan graph.
 
 ## Struktur Data Linear vs Struktur Data Non-Linear
 
@@ -129,7 +125,7 @@ Perbedaan antara Struktur Data Linear dan Non-Linear:
 
 ## Notasi Big-O
 
-“Big-O” menggambarkan tingkat kompleksitas suatu sistem. Notasi ini digunakan untuk mengukur lama waktu proses (*runtime*) pada suatu algoritma. Faktor yang memengaruhi “Big-O” diidentifikasi berdasarkan tingkat pertumbuhan data/input yang dinotasikan dengan *N*.
+“Big-O” menggambarkan tingkat kompleksitas suatu sistem. Notasi ini digunakan untuk mengukur lama waktu proses (_runtime_) pada suatu algoritma. Faktor yang memengaruhi “Big-O” diidentifikasi berdasarkan tingkat pertumbuhan data/input yang dinotasikan dengan _N_.
 Berikut grafik kompleksitas “Big-O”.
 
 <img src="https://user-images.githubusercontent.com/80623591/188458362-58f03acf-26c9-4a56-98dd-b23002b07a09.png" alt="Grafik kompleksitas Big-O" width="60%">
@@ -182,3 +178,7 @@ Berikut grafik kompleksitas “Big-O”.
 </table>
 
 Pemahaman “Big-O” berguna untuk meningkatkatkan kualitas dari algortima yang kita buat terhadap banyak data yang terlibat di dalamnya.
+
+Berikut ini adalah contoh Notasi Big O dari beberapa Struktur Data dan Algoritma
+
+<img src="https://i.ibb.co/YtQytXq/dclrxt1-6983ae59-a47b-4754-962e-b17d24624b9e.png" alt="Big O Cheatsheet">
