@@ -28,6 +28,7 @@ Modul 3
 
 * [Self-Balancing Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BSelf-Balancing-BST%5D)
 * [AVL Tree](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BAVL-Tree%5D)
+* [AVL Tree (Revised)](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/AVL-Tree-(Revised))
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BSoal-Latihan%5D)
 
 Modul 4
