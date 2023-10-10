@@ -157,8 +157,6 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
     }
     ```
 
-    ![](img/m3-3.png)
-
 
 - ### Case Left-Right Zig-zag
 
@@ -199,62 +197,81 @@ Dalam melakukan insert pada sebuah AVL kita perlu terlebih dahulu melakukan inse
 
 - ### Fungsi Utilitas
 
-    Untuk membuat sebuah node baru.
+Untuk membuat sebuah node baru.
 
-    ```c
-    AVLNode* _avl_createNode(int value) {
-        AVLNode *newNode = (AVLNode*) malloc(sizeof(AVLNode));
-        newNode->data = value;
-        newNode->height=1;
-        newNode->left = newNode->right = NULL;
-        return newNode;
+```c
+// Fungsi untuk membuat sebuah node baru
+AVLNode* _avl_createNode(int value) {
+    // Alokasi memori untuk node baru
+    AVLNode *newNode = (AVLNode*) malloc(sizeof(AVLNode));
+    // Mengisi data node dengan nilai yang diberikan
+    newNode->data = value;
+    // Mengatur tinggi node menjadi 1
+    newNode->height = 1;
+    // Mengatur pointer ke anak kiri dan kanan menjadi NULL
+    newNode->left = newNode->right = NULL;
+    // Mengembalikan pointer ke node baru
+    return newNode;
+}
+```
+
+Untuk melakukan pencarian node dengan nilai tertentu.
+
+```c
+// Fungsi untuk mencari sebuah node dengan nilai tertentu
+AVLNode* _search(AVLNode *root, int value) {
+    // Iterasi selama root tidak NULL
+    while (root != NULL) {
+        // Jika nilai lebih kecil, pergi ke anak kiri
+        if (value < root->data)
+            root = root->left;
+        // Jika nilai lebih besar, pergi ke anak kanan
+        else if (value > root->data)
+            root = root->right;
+        // Jika nilai sama, kembalikan node saat ini
+        else
+            return root;
     }
-    ```
+    // Jika node tidak ditemukan, kembalikan NULL
+    return root;
+}
+```
 
-    Untuk melakukan pencarian node dengan nilai tertentu.
+Fungsi utilitas untuk melakukan insert data dalam sebuah AVL.
 
-    ```c
-    AVLNode* _search(AVLNode *root, int value) {
-        while (root != NULL) {
-            if (value < root->data)
-                root = root->left;
-            else if (value > root->data)
-                root = root->right;
-            else
-                return root;
-        }
-        return root;
-    }
-    ```
+```c
+// Fungsi utilitas untuk melakukan insert data ke dalam sebuah AVL
+AVLNode* _insert_AVL(AVL *avl, AVLNode* node, int value) {
+    // Jika node NULL, buat node baru
+    if (node == NULL)
+        return _avl_createNode(value);
+    // Jika nilai lebih kecil, masukkan ke subtree kiri
+    if (value < node->data)
+        node->left = _insert_AVL(avl, node->left, value);
+    // Jika nilai lebih besar, masukkan ke subtree kanan
+    else if (value > node->data)
+        node->right = _insert_AVL(avl, node->right, value);
+    
+    // Update tinggi dari node saat ini
+    node->height = 1 + _max(_getHeight(node->left), _getHeight(node->right));
 
-    Fungis utilitas untuk melakukan insert data dalam sebuah AVL.
-
-    ```c
-    AVLNode* _insert_AVL(AVL *avl,AVLNode* node,int value){
-        
-        if(node==NULL)
-            return _avl_createNode(value);
-        if(value < node->data)
-            node->left = _insert_AVL(avl,node->left,value);
-        else if(value > node->data)
-            node->right = _insert_AVL(avl,node->right,value);
-        
-        node->height= 1 + _max(_getHeight(node->left),_getHeight(node->right)); 
-
-        int balanceFactor=_getBalanceFactor(node);
-        
-        if(balanceFactor > 1 && value < node->left->data)
-            return _leftCaseRotate(node);
-        if(balanceFactor > 1 && value > node->left->data)
-            return _leftRightCaseRotate(node);
-        if(balanceFactor < -1 && value > node->right->data)
-            return _rightCaseRotate(node);
-        if(balanceFactor < -1 && value < node->right->data)
-            return _rightLeftCaseRotate(node);
-        
-        return node;
-    }
-    ```
+    // Menghitung faktor keseimbangan untuk node saat ini
+    int balanceFactor = _getBalanceFactor(node);
+    
+    // Memeriksa dan menyesuaikan keseimbangan jika diperlukan
+    if (balanceFactor > 1 && value < node->left->data)
+        return _leftCaseRotate(node);
+    if (balanceFactor > 1 && value > node->left->data)
+        return _leftRightCaseRotate(node);
+    if (balanceFactor < -1 && value > node->right->data)
+        return _rightCaseRotate(node);
+    if (balanceFactor < -1 && value < node->right->data)
+        return _rightLeftCaseRotate(node);
+    
+    // Mengembalikan node yang mungkin telah dirotasi
+    return node;
+}
+```
 
 - ### Fungsi Utama
 
