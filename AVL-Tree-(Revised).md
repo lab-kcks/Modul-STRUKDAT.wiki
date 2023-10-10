@@ -85,11 +85,11 @@ int _getBalanceFactor(AVLNode* node){
 
 Dari balance factor tersebut kita memiliki 4 kemunkinan kejadian: 
 1. Apabila Balance Factor > 1 / tinggi subtree kiri > tinggi subtree kanan :
-    - Apabila tinggi subtree kiri > subtree kanan (**Case left skewed**) -> **Rotasi Right** 
+    - Apabila tinggi subtree kiri > subtree kanan (**Case left skewed**) -> **Rotasi Right/LL Cased**
     - Apabila tinggi subtree kiri < subtree kanan (**Case left right zigzag**) -> **Rotasi Left Diikuti Rotasi Right**
 
 2. Apabila Balance Factor < -1 / tinggi subtree kanan > tinggi subtree kiri : 
-    - Apabila tinggi subtree kanan > subtree kiri (**Case right skewed**) -> **Rotasi Left**
+    - Apabila tinggi subtree kanan > subtree kiri (**Case right skewed**) -> **Rotasi Left/RR Cased**
     - Apabila tinggi subtree kanan < subtree kiri (**Case right left zigzag**) -> **Rotasi Right Diikuti Rotasi Left**
 
 <p align="center">
@@ -171,7 +171,8 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
     }
     ```
 
-    ![](img/m3-5.png)
+    ![LR Rotation](img/m3-LR%20Rotation.png)
+> Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/LR%20Rotation.png
 
 - ### Case Right-Left Zig-zag
 
@@ -182,7 +183,8 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
     }
     ```
 
-    ![](img/m3-4.png)
+    ![Detail RL Rotation](img/m3-RL.png)
+> Sumber Gambar : https://github.com/AlproITS/StrukturData/wiki/img/m3-4.png
 
 ## Search dan Insertion
 
