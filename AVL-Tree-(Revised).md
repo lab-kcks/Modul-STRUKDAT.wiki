@@ -171,7 +171,11 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
     }
     ```
 
-    ![LR Rotation](img/m3-LR%20Rotation.png)
+<p align="center">
+    <img src="https://i.ibb.co/Z6qQnRG/Screenshot-23.png" width=600 length=500>
+<p align="center">
+    <img src="https://i.ibb.co/2654b8c/Screenshot-22.png" width=500 length=500>
+
 > Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/LR%20Rotation.png
 
 - ### Case Right-Left Zig-zag
@@ -182,9 +186,12 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
         return _leftRotate(node);
     }
     ```
+<p align="center">
+    <img src="https://i.ibb.co/VV0JJGJ/Screenshot-20.png" width=600 length=500>
+<p align="center">
+    <img src="https://i.ibb.co/7b4cJz5/Screenshot-21.png" width=500 length=500>
 
-    ![Detail RL Rotation](img/m3-RL.png)
-> Sumber Gambar : https://github.com/AlproITS/StrukturData/wiki/img/m3-4.png
+> Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/RL%20Rotation.png
 
 ## Search dan Insertion
 
