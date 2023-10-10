@@ -10,8 +10,8 @@ Balance Factor merupakan hasil dari pengurangan height node child kiri dikurang 
 
 $$ Balance Factor = Height Subtree Kiri - Height Subtree Kanan $$
 
-![Contoh Balance Factor](img/m3-avl-balance%20factor.png)
-> Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/AVL%20Example.png
+![Contoh Balance Factor](https://i.ibb.co/1J7CWgD/avl-tree.png)
+> Sumber Gambar : https://static.javatpoint.com/ds/images/avl-tree.png
 
 Dengan begitu, nilai valid Balance Factor hanya berikut ini $$Balance Factor = Height Subtree Kiri - Height Subtree Kanan= {-1, 0, 1} $$, jika nilai nya diluar angka angka tersebut, maka tree tersebut **imbalanced**
 
