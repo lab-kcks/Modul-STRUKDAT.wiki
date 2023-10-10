@@ -277,29 +277,39 @@ AVLNode* _insert_AVL(AVL *avl, AVLNode* node, int value) {
 
     Fungsi utama untuk mencari sebuah nilai.
 
-    ```c
-    bool avl_find(AVL *avl, int value) {
-        AVLNode *temp = _search(avl->_root, value);
-        if (temp == NULL)
-            return false;
-        
-        if (temp->data == value)
-            return true;
-        else
-            return false;
-    }
-    ```
+```c
+// Fungsi untuk mengecek apakah sebuah nilai ada dalam AVL atau tidak
+bool avl_find(AVL *avl, int value) {
+    // Mencari node dengan nilai yang diberikan
+    AVLNode *temp = _search(avl->_root, value);
+    // Jika node tidak ditemukan, kembalikan false
+    if (temp == NULL)
+        return false;
+    
+    // Jika nilai ditemukan, kembalikan true
+    if (temp->data == value)
+        return true;
+    // Jika nilai tidak ditemukan, kembalikan false
+    else
+        return false;
+}
+```
 
     Fungsi utama untuk memasukan sebuah data.
 
-    ```c
-    void avl_insert(AVL *avl,int value){
-        if(!avl_find(avl,value)){
-            avl->_root = _insert_AVL(avl,avl->_root,value);
-            avl->_size++;
-        }
+```c
+// Fungsi untuk memasukkan sebuah nilai ke dalam AVL
+void avl_insert(AVL *avl, int value) {
+    // Hanya memasukkan nilai jika belum ada dalam AVL
+    if (!avl_find(avl, value)) {
+        // Memanggil fungsi insert dan meng-update root
+        avl->_root = _insert_AVL(avl, avl->_root, value);
+        // Menambahkan ukuran AVL
+        avl->_size++;
     }
-    ```
+}
+```
+
 
 ## Deletion
 
@@ -307,75 +317,97 @@ Tidak jauh berbeda dengan melakukan insert pada AVL dalam melakukan remove pada 
 
 - ### Fungsi Utilitas
 
-    ```c
-    AVLNode* _findMinNode(AVLNode *node) {
-        AVLNode *currNode = node;
-        while (currNode && currNode->left != NULL)
-            currNode = currNode->left;
-        return currNode;
-    }
-    ```
+```c
+// Fungsi untuk mencari node dengan nilai terkecil dalam sebuah subtree
+AVLNode* _findMinNode(AVLNode *node) {
+    // Mengatur node awal untuk iterasi
+    AVLNode *currNode = node;
+    // Iterasi hingga menemukan node dengan nilai terkecil
+    while (currNode && currNode->left != NULL)
+        currNode = currNode->left;
+    // Mengembalikan node dengan nilai terkecil
+    return currNode;
+}
+```
 
-    ```c
-    AVLNode* _remove_AVL(AVLNode* node,int value){
-        if(node==NULL)
-            return node;
-        if(value > node->data)
-            node->right=_remove_AVL(node->right,value);
-        else if(value < node->data)
-            node->left=_remove_AVL(node->left,value);
-        else{
-            AVLNode *temp;
-            if((node->left==NULL)||(node->right==NULL)){
-                temp=NULL;
-                if(node->left==NULL) temp=node->right;  
-                else if(node->right==NULL) temp=node->left;
-                
-                if(temp==NULL){
-                    temp=node;
-                    node=NULL;
-                }
-                else
-                    *node=*temp;   
-                
-                free(temp);
-            }
-            else{
-                temp = _findMinNode(node->right);
-                node->data=temp->data;
-                node->right=_remove_AVL(node->right,temp->data);
-            }    
-        }
-
-        if(node==NULL) return node;
-        
-        node->height=_max(_getHeight(node->left),_getHeight(node->right))+1;
-
-        int balanceFactor= _getBalanceFactor(node);
-        
-        if(balanceFactor>1 && _getBalanceFactor(node->left)>=0) 
-            return _leftCaseRotate(node);
-
-        if(balanceFactor>1 && _getBalanceFactor(node->left)<0) 
-            return _leftRightCaseRotate(node);
-    
-        if(balanceFactor<-1 && _getBalanceFactor(node->right)<=0) 
-            return _rightCaseRotate(node);
-
-        if(balanceFactor<-1 && _getBalanceFactor(node->right)>0) 
-            return _rightLeftCaseRotate(node);
-        
+```c
+// Fungsi untuk menghapus sebuah node dari AVL
+AVLNode* _remove_AVL(AVLNode* node, int value) {
+    // Jika node NULL, kembalikan NULL
+    if (node == NULL)
         return node;
+
+    // Mencari node yang akan dihapus
+    if (value > node->data)
+        node->right = _remove_AVL(node->right, value);
+    else if (value < node->data)
+        node->left = _remove_AVL(node->left, value);
+    else {
+        // Node ditemukan
+        AVLNode *temp;
+        
+        // Kasus dengan satu anak atau tanpa anak
+        if ((node->left == NULL) || (node->right == NULL)) {
+            temp = NULL;
+            if (node->left == NULL) temp = node->right;
+            else if (node->right == NULL) temp = node->left;
+            
+            if (temp == NULL) {
+                temp = node;
+                node = NULL;
+            } else
+                *node = *temp;
+            
+            free(temp);
+        } else {
+            // Kasus dengan dua anak
+            // Cari node dengan nilai terkecil pada subtree kanan
+            temp = _findMinNode(node->right);
+            // Salin data
+            node->data = temp->data;
+            // Hapus node yang sudah disalin datanya
+            node->right = _remove_AVL(node->right, temp->data);
+        }
     }
-    ```
+
+    // Jika node NULL, kembalikan NULL
+    if (node == NULL) return node;
+
+    // Update tinggi node
+    node->height = _max(_getHeight(node->left), _getHeight(node->right)) + 1;
+
+    // Menghitung faktor keseimbangan
+    int balanceFactor = _getBalanceFactor(node);
+
+    // Lakukan rotasi untuk mempertahankan keseimbangan
+    if (balanceFactor > 1 && _getBalanceFactor(node->left) >= 0) 
+        return _leftCaseRotate(node);
+
+    if (balanceFactor > 1 && _getBalanceFactor(node->left) < 0)
+        return _leftRightCaseRotate(node);
+
+    if (balanceFactor < -1 && _getBalanceFactor(node->right) <= 0)
+        return _rightCaseRotate(node);
+
+    if (balanceFactor < -1 && _getBalanceFactor(node->right) > 0)
+        return _rightLeftCaseRotate(node);
+
+    // Mengembalikan node yang mungkin telah dirotasi
+    return node;
+}
+```
 
 - ### Fungsi Utama
 
-    ```c
-    void avl_remove(AVL *avl,int value) {
-        if(avl_find(avl,value)) {
-            avl->_root=_remove_AVL(avl->_root,value);
-            avl->_size--;
-        }
+```c
+// Fungsi untuk menghapus sebuah nilai dari AVL
+void avl_remove(AVL *avl, int value) {
+    // Hanya menghapus jika nilai ditemukan dalam AVL
+    if (avl_find(avl, value)) {
+        // Memanggil fungsi penghapusan dan meng-update root
+        avl->_root = _remove_AVL(avl->_root, value);
+        // Mengurangi ukuran AVL
+        avl->_size--;
     }
-    ```
+}
+```
