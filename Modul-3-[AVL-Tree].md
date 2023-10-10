@@ -28,6 +28,9 @@ Ketika Balance Factor lebih kecil dari -1 (**BF < -1**) atau lebih besar dari 1 
   - Height Subtree Kiri > Height Subtree Kanan (Case Left Skewed) &rarr; Rotasi Kanan (RR)
   - Height Subtree Kiri < Height Subtree Kanan (Case Left ZigZag) &rarr; Rotasi Kiri diikuti Rotasi Kanan (LR)
 
+<p align="center">
+    <img src="https://s3.amazonaws.com/hr-challenge-images/0/1436854305-b167cc766c-AVL_Tree_Rebalancing.svg.png" width=600 length=600>
+
 ### Rotasi Kiri / Left Rotation (LL)
 
 Rotasi Kiri terjadi ketika **Balance Factor < -1** dan  **Height Subtree Kiri < Height Subtree Kanan**.
