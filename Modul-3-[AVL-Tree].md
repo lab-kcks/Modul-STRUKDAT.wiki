@@ -13,6 +13,9 @@ $$ Balance Factor = Height Subtree Kiri - Height Subtree Kanan $$
 ![Contoh Balance Factor](img/m3-avl-balance%20factor.png)
 > Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/AVL%20Example.png
 
+Dengan begitu, nilai Balance Factor akan seperti berikut ini
+$$ Balance Factor = Height Subtree Kiri - Height Subtree Kanan = {-1, 0, 1} $$
+
 ## Rotasi
 
 Ketika Balance Factor lebih kecil dari -1 (**BF < -1**) atau lebih besar dari 1 (**BF > 1**), maka akan dilakukan rotasi. Terdapat 4 rotasi pada AVL Tree yaitu :
