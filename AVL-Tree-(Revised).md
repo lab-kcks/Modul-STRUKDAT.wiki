@@ -11,6 +11,22 @@ AVL memiliki terminology yang sama seperti pada modul sebelumnya, hanya terdapat
 - Balance Factor :  selisih antara height node kiri dengan node kanan
 - Ancestor : seluruh node yang terletak diatas node dan memiliki jalur yang sama
 
+<p align="center">
+    <img src="https://i.ibb.co/qDjVWQJ/Screenshot-19.png" width=400 length=400>
+
+
+Balance Factor merupakan hasil dari pengurangan height node child kiri dikurang height node child kanan. Dapat juga ditulis sebagai berikut :
+
+$$ Balance Factor = Height Subtree Kiri - Height Subtree Kanan $$
+
+<p align="center">
+    <img src="https://i.ibb.co/1J7CWgD/avl-tree.png" width=250 length=250>
+
+> Sumber Gambar : https://static.javatpoint.com/ds/images/avl-tree.png
+
+Dengan begitu, nilai valid Balance Factor hanya berikut ini $$Balance Factor = Height Subtree Kiri - Height Subtree Kanan= {-1, 0, 1} $$
+Jika nilai nya diluar angka angka tersebut, maka tree tersebut **imbalanced**
+
 ![](img/m3-1.png)
 
 ## Representasi Node
@@ -68,7 +84,6 @@ int _getBalanceFactor(AVLNode* node){
 ```
 
 Dari balance factor tersebut kita memiliki 4 kemunkinan kejadian: 
-
 1. Apabila Balance Factor > 1 / tinggi subtree kiri > tinggi subtree kanan :
     - Apabila tinggi subtree kiri > subtree kanan (**Case left skewed**) -> **Rotasi Right** 
     - Apabila tinggi subtree kiri < subtree kanan (**Case left right zigzag**) -> **Rotasi Left Diikuti Rotasi Right**
@@ -76,6 +91,9 @@ Dari balance factor tersebut kita memiliki 4 kemunkinan kejadian:
 2. Apabila Balance Factor < -1 / tinggi subtree kanan > tinggi subtree kiri : 
     - Apabila tinggi subtree kanan > subtree kiri (**Case right skewed**) -> **Rotasi Left**
     - Apabila tinggi subtree kanan < subtree kiri (**Case right left zigzag**) -> **Rotasi Right Diikuti Rotasi Left**
+
+<p align="center">
+    <img src="https://s3.amazonaws.com/hr-challenge-images/0/1436854305-b167cc766c-AVL_Tree_Rebalancing.svg.png" width=500 length=500>
 
 Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
 
