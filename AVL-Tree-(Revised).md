@@ -119,7 +119,7 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
 
     Untuk rotasi kanan caranya adalah child sebelah kiri dari pivotNode menjadi parent baru. Kemudian anak sebelah kanan dari parent baru akan menjadi left child dari pivotNode. Kemudian pivotNode akan menjadi right child dari parent baru. Kemudian lakukan update height untuk pivotNode dan newParrent node.
 
-[RR Rotation](img/m3-RR%20Rotation.png)
+![check](img/m3-RR%20Rotation.png)
 > Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/RR%20Rotation.png
 
     **Right rotation** ini bisa menyelesaikan permasalahan untuk **Case Left Skewed**.
@@ -152,7 +152,7 @@ Terdapat dua macam rotasi yang digunakan, yaitu rotasi kiri dan kanan.
 
     Pada rotasi kiri caranya adalah right child dari pivotNode akan menjadi menjadi parent baru. Kemudian left child dari newParent akan menjadi right child pivotNode. Kemudian pivotNode akan menjadi right child dari parent baru. Kemudian lakukan update height untuk pivotNode dan newParrent node.
 
-[LL Rotation](img/m3-LL%20Rotation.png)
+![check](img/m3-LL%20Rotation.png)
 >Sumber Gambar : http://www.btechsmartclass.com/data_structures/ds_images/LL%20Rotation.png
 
 
