@@ -11,7 +11,6 @@
     - Linked List
     - Soal-Latihan
 - **Modul 1 - Struktur Data Linear**
-    - Standard Template Library
     - Stack
     - Queue
     - Deque (Double-Ended Queue)
@@ -22,7 +21,8 @@
 - **Modul 3 - Self Balancing BST dan AVL-Tree**
     - Pengenalan Self-Balancing Tree
     - AVL Tree
-- **Modul 4 - Pengenalan Graf**
+- **Modul 4 - Standard Template Library dan Pengenalan Graf**
+    - Standard Template Library
     - Pengenalan Graf
     - Traversal Graf
 - **Modul 5 - Aplikasi Graf**
