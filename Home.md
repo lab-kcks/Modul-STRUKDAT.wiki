@@ -5,11 +5,13 @@
 ## Daftar isi
 
 - **Modul 0 - Struktur Data, Dynamic Array dan Linked List**
-    - Pengantar struktur data
+    - Pengantar Struktur Data
+    - Pengantar C++
     - Dynamic Array
     - Linked List
     - Soal-Latihan
 - **Modul 1 - Struktur Data Linear**
+    - Standard Template Library
     - Stack
     - Queue
     - Deque (Double-Ended Queue)
@@ -20,9 +22,7 @@
 - **Modul 3 - Self Balancing BST dan AVL-Tree**
     - Pengenalan Self-Balancing Tree
     - AVL Tree
-- **Modul 4 - C++ Standard-Template Library dan Pengenalan Graf**
-    - Pengantar C++
-    - Standard Template Library (STL)
+- **Modul 4 - Pengenalan Graf**
     - Pengenalan Graf
     - Traversal Graf
 - **Modul 5 - Aplikasi Graf**
