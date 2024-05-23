@@ -33,7 +33,7 @@ Modul 3
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-3-%5BSoal-Latihan%5D)
 
 Modul 4
-* [Standard Template Library](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-1-%5BStandard-Template-Library%5D)
+* [Standard Template Library](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BStandard-Template-Library%5D)
 * [Pengenalan Graf](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BPengenalan-Graf%5D)
 * [Traversal Graf](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BTraversal-Graf%5D)
 * [Soal Latihan](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-4-%5BSoal-Latihan%5D)
