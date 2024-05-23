@@ -1,4 +1,116 @@
-## Standard Template Library Container
+# Standard Template Library
+Standard Template Library (STL) di C++ adalah sebuah library standar yang menyediakan sejumlah kelas template dan fungsi yang dirancang untuk mempermudah dan mempercepat proses pengembangan program. STL memberikan berbagai struktur data dan algoritma yang sering digunakan, yang diimplementasikan dengan efisien dan konsisten, sehingga programmer tidak perlu menulis ulang kode-kode yang umum digunakan. Tujuan utama dari STL adalah untuk men-standarisasi dan meningkatkan performa kode yang dituliskan dengan tepat. 
+
+Misalnya, daripada bingung apakah array biasa bisa menampung lebih dari 257 data, kita bisa menggunakan vector yang secara otomatis memperluas kapasitasnya. Vector sebenarnya mirip dengan array, tetapi lebih fleksibel karena bisa dengan mudah diperbesar atau diperkecil sesuai kebutuhan. Ini membuat kita tidak perlu lagi pusing soal ukuran. Selain itu, vector memungkinkan kita untuk memanfaatkan berbagai algoritma dari STL untuk manipulasi data, sehingga lebih praktis dan aman dibandingkan array biasa.
+
+
+STL ini sendiri memiliki empat komponen, yaitu:
+1. Algoritma
+2. Containers
+3. Function
+4. Iterators
+
+## Contoh penggunaan Standard Template Library
+![bobbl sort](https://github.com/lab-kcks/Modul-STRUKDAT/assets/121095246/aa0ea971-4409-414c-8fb4-7c7c073d55ff)
+
+
+### Contoh sorting tanpa STL dalam C++:
+```cpp
+#include <iostream>
+
+using namespace std;
+
+// Fungsi untuk mengurutkan array menggunakan algoritma bubblesort
+void bubbleSort(int arr[], int n) {
+    for (int i = 0; i < n-1; ++i) {
+        for (int j = 0; j < n-i-1; ++j) {
+            if (arr[j] > arr[j+1]) {
+                // Menukar elemen arr[j] dan arr[j+1]
+                int temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+}
+
+int main() {
+    int numbers[] = {29, 10, 14, 37, 14, 2, 17, 41, 32, 5};
+    int n = sizeof(numbers) / sizeof(numbers[0]);
+
+    // Mengurutkan elemen dalam array
+    bubbleSort(numbers, n);
+
+    // Menampilkan elemen-elemen yang sudah diurutkan
+    for (int i = 0; i < n; ++i) {
+        cout << numbers[i] << " ";
+    }
+
+    return 0;
+}
+```
+
+
+### Contoh sorting dengan STL dalam C++:
+```cpp
+#include <iostream>
+#include <vector>
+#include <algorithm>
+
+using namespace std;
+
+int main() {
+    vector<int> numbers = {29, 10, 14, 37, 14, 2, 17, 41, 32, 5};
+
+    // Mengurutkan elemen dalam vector
+    sort(numbers.begin(), numbers.end());
+
+    // Menampilkan elemen-elemen yang sudah diurutkan
+    for (int num : numbers) {
+        cout << num << " ";
+    }
+
+    return 0;
+}
+```
+
+***
+
+
+## [ 1 ] Standard Template Library Algorithm
+Komponen algorithm di STL (Standard Template Library) adalah sekumpulan fungsi yang menyediakan berbagai algoritma umum untuk operasi pada data, seperti pengurutan, pencarian, manipulasi, dan lainnya. Berikut adalah beberapa jenis algoritma yang termasuk dalam komponen ini:
+1. **Pengurutan (Sorting)**: Algoritma untuk mengurutkan elemen-elemen dalam kontainer.
+* Contoh: sort, stable_sort, partial_sort
+
+2. **Pencarian (Searching)**: Algoritma untuk mencari elemen dalam kontainer.
+* Contoh: find, binary_search, find_if
+
+3. **Pengurutan Parsial (Partial Sorting)**: Algoritma untuk mengurutkan sebagian dari kontainer.
+* Contoh: partial_sort, nth_element
+
+4. **Modifikasi (Modifying)**: Algoritma untuk memodifikasi elemen dalam kontainer.
+* Contoh: copy, copy_if, fill, transform
+
+5. **Penghapusan (Removing)**: Algoritma untuk menghapus elemen dari kontainer.
+* Contoh: remove, remove_if, unique
+
+6. **Permutasi (Permutation)**: Algoritma untuk menghasilkan permutasi elemen.
+* Contoh: next_permutation, prev_permutation
+
+7. **Akumulasi dan Perhitungan (Numeric)**: Algoritma untuk melakukan operasi numerik pada elemen kontainer.
+* Contoh: accumulate, inner_product, partial_sum
+
+8. **Pemeriksaan (Checking)**: Algoritma untuk memeriksa kondisi pada elemen kontainer.
+* Contoh: all_of, any_of, none_of
+
+9. **Penggabungan (Merging)**: Algoritma untuk menggabungkan elemen dari dua kontainer yang terurut.
+* Contoh: merge, inplace_merge
+
+10. **Rotasi dan Partisi (Rotation and Partitioning)**: Algoritma untuk mengatur ulang elemen dalam kontainer.
+* Contoh: rotate, partition, stable_partition
+
+
+## [ 2 ] Standard Template Library Container
 
 Container adalah sebuah obyek yang digunakan untuk menyimpan sekumpulan obyek lain (disebut sebagai elemen pada container tersebut). Container ini dimplementasikan dengan template class sehingga sudah tersedia fungsi-fungsi yang nantinya bisa digunakan untuk mengakses elemen-elemennya.
 ### `std::array`
@@ -216,3 +328,67 @@ Implementasi `map`, `set`, `priority_queue`, dan `PBDS` menggunakan struktur dat
 Contoh implementasi STL PBDS dapat dilihat di link [berikut](https://github.com/lab-kcks/Modul-STRUKDAT/blob/main/C%2B%2B/Modul%204%20-%20Standard%20Template%20Library/PBDS.cpp).
  
 Untuk informasi lebih detail mengenai STL dapat dibaca di : cplusplus.com Khusus untuk PBDS dapat dilihat di : [https://codeforces.com/blog/entry/11080](https://codeforces.com/blog/entry/11080).
+
+## [ 3 ] Standard Template Library Functors
+Komponen functors di STL (Standard Template Library) mengacu pada objek yang bertindak seperti fungsi. Functors, atau function objects, adalah kelas atau struct yang mengimplementasikan operator () sehingga objek dari kelas tersebut bisa digunakan sebagai fungsi. Functors sering digunakan untuk mengkustomisasi perilaku algoritma STL.
+
+### Contoh penggunaan functors
+```cpp
+#include <iostream>
+
+// Definisi functor yang mengimplementasikan operator ()
+struct Add {
+    int operator()(int a, int b) const {
+        return a + b;
+    }
+};
+
+int main() {
+    Add add;
+    std::cout << "5 + 3 = " << add(5, 3) << std::endl;
+    return 0;
+}
+```
+
+### Lambda Expressions
+C++11 memperkenalkan lambda expressions, yang sering digunakan sebagai alternatif functors. Lambda memungkinkan pembuatan fungsi anonim dengan sintaks yang lebih ringkas.
+
+
+## [ 4 ] Standard Template Library Iterator
+Komponen iterator di STL (Standard Template Library) adalah objek yang digunakan untuk melintasi dan mengakses elemen-elemen dalam sebuah kontainer seperti vector, list, atau map. Mereka terutama digunakan dalam urutan angka, karakter, dll. Iterator menyediakan cara yang abstrak dan konsisten untuk mengakses elemen-elemen dalam kontainer tanpa tergantung pada tipe kontainer itu sendiri. 
+
+### Operations of iterators:
+1. begin(): Fungsi ini digunakan untuk mengembalikan posisi awal (iterator) dari kontainer.
+2. end(): Fungsi ini digunakan untuk mengembalikan posisi setelah akhir (iterator) dari kontainer.
+3. advance(): Fungsi ini digunakan untuk menginkrementasi posisi iterator sebanyak jumlah tertentu yang ditentukan dalam argumennya.
+4. next(): Fungsi ini mengembalikan iterator baru yang menunjukkan posisi setelah menginkrementasi posisi sebanyak yang ditentukan dalam argumennya.
+5. prev(): Fungsi ini mengembalikan iterator baru yang menunjukkan posisi setelah mengurangi posisi sebanyak yang ditentukan dalam argumennya.
+6. inserter(): Fungsi ini digunakan untuk menyisipkan elemen pada posisi tertentu dalam kontainer. Fungsi ini menerima 2 argumen, yaitu kontainer dan iterator ke posisi di mana elemen akan disisipkan.
+
+
+### Contoh penggunaan iterator dalam C++
+```cpp
+#include<iostream> 
+#include<iterator> // for iterators 
+#include<vector> // for vectors 
+using namespace std; 
+int main() 
+{ 
+	vector<int> ar = { 1, 2, 3, 4, 5 }; 
+	
+	// Declaring iterator to a vector 
+	vector<int>::iterator ptr = ar.begin(); 
+	
+	// Using advance() to increment iterator position 
+	// points to 4 
+	advance(ptr, 3); 
+	
+	// Displaying iterator position 
+	cout << "The position of iterator after advancing is : "; 
+	cout << *ptr << " "; 
+	
+	return 0; 
+	
+} 
+```
+
