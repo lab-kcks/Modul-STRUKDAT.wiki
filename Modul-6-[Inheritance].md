@@ -51,4 +51,102 @@ public:
     }
 };
 ```
-Pada program di atas class Dog dan class Cat memperoleh properti pada base class Animal. 
+Pada program di atas class Dog dan class Cat memperoleh properti pada base class Animal.
+
+## Jenis-jenis Inheritance
+Terdapat beberapa jenis inheritance, diantaranya:
+1. Single inheritance
+2. Multilevel inheritance
+3. Multiple inheritance
+4. Hierarchical inheritance
+5. Hybrid inheritance
+
+### [1] Single Inheritance
+Suatu subclass diwarisi oleh satu base class saja.
+
+**Format**
+```cpp
+class subclass_name : access_mode base_class
+{
+  // body of subclass
+};
+```
+```
+class A
+{ 
+... .. ... 
+};
+class B: public A
+{
+... .. ...
+};
+```
+
+
+### [2] Multiple Inheritance
+Suatu base class mewarisi lebih dari 1 class.
+
+**Format**
+```cpp
+class subclass_name : access_mode base_class1, access_mode base_class2, ....
+{
+  // body of subclass
+};
+```
+```cpp
+class B
+{ 
+... .. ... 
+};
+class C
+{
+... .. ...
+};
+class A: public B, public C
+{
+... ... ...
+};
+```
+
+### [3] Multilevel Inheritance
+Derived class dibuat dari derived class lain.
+```cpp
+class C
+{ 
+... .. ... 
+};
+class B:public C
+{
+... .. ...
+};
+class A: public B
+{
+... ... ...
+};
+```
+
+### [4] Hierarchical Inheritance
+Lebih dari satu subclass diwariskan oleh satu base class.
+```
+class A  
+{  
+    // body of the class A.  
+}    
+class B : public A   
+{  
+    // body of class B.  
+}  
+class C : public A  
+{  
+    // body of class C.  
+}   
+class D : public A  
+{  
+    // body of class D.  
+}   
+```
+
+### [5] Hybrid Inheritance
+Menggunakan campuran dari jenis-jenis inheritance yang berbeda.
+![](https://media.geeksforgeeks.org/wp-content/uploads/Hybrid-Inheritance.png)
+> Source: https://media.geeksforgeeks.org/wp-content/uploads/Hybrid-Inheritance.png
