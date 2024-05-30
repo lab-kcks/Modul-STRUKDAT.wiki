@@ -4,6 +4,7 @@ Konsep "Access Modifier" atau "Visibility" adalah bagian penting dari pemrograma
 - Ketika sebuah property atau method dinyatakan sebagai public, maka seluruh kode program di luar class bisa mengaksesnya, termasuk class turunan.
 
 **Analogi public**
+
 ![img](https://github.com/lab-kcks/Modul-STRUKDAT/assets/143340695/7ebe9264-1373-44d0-b8bc-8ba86e77bbd3)
 
 **Private**
