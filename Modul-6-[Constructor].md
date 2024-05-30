@@ -6,7 +6,7 @@ Constructor adalah metode khusus dalam sebuah kelas yang dipanggil secara otomat
 2. Parameterized Constructor
 3. Copy Constructor
 
-**Default Constructor**
+## Default Constructor
 Constructor ini tidak memerlukan parameter dan biasanya digunakan untuk memberikan nilai awal pada anggota data.
 
 Contoh:
@@ -37,7 +37,7 @@ int main() {
 }
 ```
 
-**Parameterized Constructor**
+## Parameterized Constructor
 Constructor ini digunakan ketika kita ingin menginisialisasi data anggota dengan nilai tertentu pada saat pembuatan objek.
 
 Contoh:
@@ -74,7 +74,7 @@ Parameterized constructor adalah constructor yang menerima parameter untuk mengi
 
 Ketika objek Mahasiswa dibuat menggunakan constructor ini, nilai-nilai yang diberikan sebagai parameter akan digunakan untuk menginisialisasi anggota data nama dan nrp.
 
-**Copy Constructor**
+## Copy Constructor
 Constructor ini digunakan untuk membuat objek baru sebagai salinan dari objek yang sudah ada.
 ```cpp
 #include <iostream>
