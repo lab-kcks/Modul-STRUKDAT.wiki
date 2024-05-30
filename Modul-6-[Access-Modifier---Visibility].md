@@ -1,0 +1,10 @@
+Konsep "Access Modifier" atau "Visibility" adalah bagian penting dari pemrograman berorientasi objek karena membantu mengatur akses terhadap properti dan metode dari suatu kelas. Berikut adalah penjelasan lebih lanjut tentang keyword yang sering digunakan:
+* Public
+Ketika sebuah property atau method dinyatakan sebagai public, maka seluruh kode program di luar class bisa mengaksesnya, termasuk class turunan.
+
+* Private
+Ketika sebuah property atau method dinyatakan sebagai private, maka property atau method tersebut tidak bisa diakses dari luar class, termasuk juga dari class turunan. Satu-satunya yang bisa mengakses adalah kode program yang ada di dalam class itu sendiri.
+
+* Protected
+- Ketika sebuah property atau method dinyatakan sebagai protected, maka property atau method tersebut tidak bisa diakses dari luar class, namun masih bisa diakses oleh class itu sendiri atau turunan class tersebut.
+- Protected mirip seperti private, yakni tidak bisa diakses di luar class. Perbedaannya hanya ketika class itu di turunkan, dimana property atau method yang di-set sebagai protected masih bisa diakses oleh class turunan.
