@@ -21,3 +21,56 @@ Konsep "Access Modifier" atau "Visibility" adalah bagian penting dari pemrograma
 **Analogi Protected**
 
 ![img](https://github.com/lab-kcks/Modul-STRUKDAT/assets/143340695/2ee7d727-0c57-4aaf-925b-7a041040b3da)
+
+**Definisi Kelas MyClass**
+```
+class MyClass {
+    private:
+        int privateVar;
+
+    public:
+        int publicVar;
+
+    protected:
+        int protectedVar;
+
+    public:
+        // Constructor
+        MyClass() {
+            privateVar = 0;
+            publicVar = 0;
+            protectedVar = 0;
+        }
+
+        // Method untuk mengakses privateVar
+        int getPrivateVar() {
+            return privateVar;
+        }
+
+        // Method untuk mengatur privateVar
+        void setPrivateVar(int val) {
+            privateVar = val;
+        }
+};
+```
+
+**Fungsi Utama (main)**
+```
+int main() {
+    MyClass obj;
+    
+    // Mengakses dan mengubah nilai properti publik
+    obj.publicVar = 10;
+    cout << "Public Var: " << obj.publicVar << endl;
+
+    // Tidak dapat mengakses properti private atau protected
+    // obj.privateVar = 20;  // Error: Tidak dapat mengakses properti private dari luar kelas
+    // obj.protectedVar = 30;  // Error: Tidak dapat mengakses properti protected dari luar kelas
+
+    // Mengakses properti private melalui method
+    obj.setPrivateVar(20);
+    cout << "Private Var: " << obj.getPrivateVar() << endl;
+
+    return 0;
+}
+```
