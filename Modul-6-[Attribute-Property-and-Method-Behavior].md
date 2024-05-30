@@ -2,7 +2,7 @@ Attribute/Property adalah anggota variabel data yang berada dalam sebuah class y
 
 Method/Behavior adalah fungsi yang terdapat dalam sebuah class. Method/Behavior dapat menggunakan suatu parameter dan menerima argumen yang nantinya dapat dimanipulasi untuk menghasilkan sebuah output sesuai tujuan dibuatnya Method/Behavior tersebut. 
 
-```
+```cpp
 class Cat { 
 private:
   string breed; // ini adalah attribute/property breed yang berada di class Cat
