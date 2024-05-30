@@ -130,20 +130,20 @@ Lebih dari satu subclass diwariskan oleh satu base class.
 ```cpp
 class A  
 {  
-    // body of the class A.  
-}    
-class B : public A   
+    // body of the class A.
+}
+class B : public A
 {  
     // body of class B.  
-}  
-class C : public A  
-{  
+}
+class C : public A
+{
     // body of class C.  
-}   
-class D : public A  
+}
+class D : public A
 {  
     // body of class D.  
-}   
+}
 ```
 
 ### [5] Hybrid Inheritance
