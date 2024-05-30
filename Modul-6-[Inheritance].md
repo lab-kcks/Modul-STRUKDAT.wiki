@@ -127,7 +127,7 @@ class A: public B
 
 ### [4] Hierarchical Inheritance
 Lebih dari satu subclass diwariskan oleh satu base class.
-```
+```cpp
 class A  
 {  
     // body of the class A.  
