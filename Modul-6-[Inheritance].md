@@ -25,7 +25,7 @@ class  <derived_class_name> : <access-specifier> <base_class_name>
 ```
 
 ### Contoh sederhana
-```
+```cpp
 class Animal {
 public:
     void eat() {
