@@ -13,3 +13,51 @@ Dengan arti bahwa overriding method membuat ulang method tertentu yang sama deng
 ![image](https://github.com/lab-kcks/Modul-STRUKDAT/assets/143340695/e65bc312-7bc3-4d2d-ab78-fe861bb994ca)
 
 Dalam analogi overriding ini, bayangkan Anda memiliki sebuah kelas mobil yang telah diturunkan dari kelas induk, misalnya "Mobil". Kemudian, Anda ingin membuat kelas baru yang spesifik untuk mobil sport, misalnya "MobilSport", yang memiliki beberapa fitur tambahan, seperti Turbo.
+
+Sekarang, Anda ingin mencetak data mobil dalam kelas "MobilSport", tetapi Anda juga ingin mencakup informasi tambahan tentang fitur Turbo. Namun, metode cetak data mobil yang ada di kelas "Mobil" hanya mencetak warna cat, jenis mobil, dan tipe transmisi. Ini tidak mencakup informasi tentang Turbo.
+
+Untuk mengatasi ini, Anda menggunakan overriding. Anda membuat ulang metode cetak data mobil dalam kelas "MobilSport", tetapi kali ini Anda memperbarui aksinya agar mencakup informasi tentang Turbo. Misalnya, Anda menambahkan baris untuk mencetak status Turbo.
+
+*** Deklarasi Kelas Mobil**
+```
+class Mobil {
+protected:
+    string warna;
+    string jenis;
+    string transmisi;
+public:
+    Mobil(string _warna, string _jenis, string _transmisi)
+        : warna(_warna), jenis(_jenis), transmisi(_transmisi) {}
+    virtual void cetakDataMobil() {
+        cout << "Warna: " << warna << endl;
+        cout << "Jenis: " << jenis << endl;
+        cout << "Transmisi: " << transmisi << endl;
+    }
+};
+```
+
+*** Deklarasi Kelas MobilSport (Turunan dari Mobil) dan Override Metode cetakDataMobil**
+```
+class MobilSport : public Mobil {
+private:
+    int banyakBan;
+    bool statusTurbo;
+public:
+    MobilSport(string _warna, string _jenis, string _transmisi, int _banyakBan, bool _statusTurbo)
+        : Mobil(_warna, _jenis, _transmisi), banyakBan(_banyakBan), statusTurbo(_statusTurbo) {}
+    void cetakDataMobil() override {
+        Mobil::cetakDataMobil();
+        cout << "Banyak Ban: " << banyakBan << endl;
+        cout << "Status Turbo: " << (statusTurbo ? "Aktif" : "Tidak Aktif") << endl;
+    }
+};
+```
+
+*** Fungsi Main:**
+```
+int main() {
+    MobilSport objSportUdin("Merah", "Sport", "Manual", 4, true);
+    objSportUdin.cetakDataMobil();
+    return 0;
+}
+```
