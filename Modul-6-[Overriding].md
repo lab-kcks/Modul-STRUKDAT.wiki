@@ -1,4 +1,5 @@
 **Definisi Overriding?**
+
 Overriding adalah sebuah method dari superclass (kelas induk) yang ditulis kembali pada subclass (kelas anak). Karena sering kali terdapat sebuah method dari superclass (kelas induk) yang aksi pada methodnya tidak sesuai jika diterapkan pada subclass (kelas anak).
 
 Terdapat beberapa aturan agar bisa disebut overriding:
