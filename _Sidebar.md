@@ -50,6 +50,7 @@ Modul 6
 * [Constructor](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BConstructor%5D)
 * [Setter & Getter](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BSetter-&-Getter%5D)
 * [Encapsulation](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BEncapsulation%5D)
+* [Inheritance](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BInheritance%5D)
 * [Overriding](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BOverriding%5D)
 * [Access Modifier / Visibility](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BAccess-Modifier--Visibility%5D)
 * [Abstraction](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BAbstraction%5D)
