@@ -5,7 +5,7 @@ Object adalah instance dari suatu class. Saat sebuah object dibuat, memory baru 
 ![image](https://github.com/lab-kcks/Modul-STRUKDAT/assets/115382618/9d9ee764-5109-44a3-9e21-7501a8baffee)
 > Sumber Gambar: https://images.shiksha.com/mediadata/ugcDocuments/images/wordpressImages/2023_01_MicrosoftTeams-image-10.jpg
 
-```
+```cpp
 // ini adalah contoh class Cat
 class Cat { 
 private:
