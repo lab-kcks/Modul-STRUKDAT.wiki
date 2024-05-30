@@ -1,4 +1,4 @@
-# Modul Struktur Data
+# Modul Struktur Data dan Pemrograman Berorientasi Objek
 
 > Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disusun oleh  tim asisten mata kuliah Struktur Data 2022 - Departemen Teknologi Informasi ITS.
 
