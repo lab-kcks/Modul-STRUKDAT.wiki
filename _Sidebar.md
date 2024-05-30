@@ -50,5 +50,7 @@ Modul 6
 * [Constructor](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BConstructor%5D)
 * [Setter & Getter](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BSetter-&-Getter%5D)
 * [Encapsulation](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BEncapsulation%5D)
+* [Overriding]https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BOverriding%5D
+
 * [Abstraction](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BAbstraction%5D)
 * [Polymorphism](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BPolymorphism%5D)
