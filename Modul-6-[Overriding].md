@@ -18,7 +18,7 @@ Sekarang, Anda ingin mencetak data mobil dalam kelas "MobilSport", tetapi Anda j
 
 Untuk mengatasi ini, Anda menggunakan overriding. Anda membuat ulang metode cetak data mobil dalam kelas "MobilSport", tetapi kali ini Anda memperbarui aksinya agar mencakup informasi tentang Turbo. Misalnya, Anda menambahkan baris untuk mencetak status Turbo.
 
-**Deklarasi Kelas Mobil**
+**Kelas Mobil dengan Metode Virtual**
 ```
 class Mobil {
 protected:
@@ -35,8 +35,9 @@ public:
     }
 };
 ```
+Metode Virtual: Metode cetakDataMobil() didefinisikan sebagai virtual. Ini penting karena memungkinkan metode ini di-override di kelas turunan.
 
-**Deklarasi Kelas MobilSport (Turunan dari Mobil) dan Override Metode cetakDataMobil**
+**Kelas MobilSport Meng-override Metode cetakDataMobil**
 ```
 class MobilSport : public Mobil {
 private:
@@ -52,8 +53,11 @@ public:
     }
 };
 ```
+* Override: Metode cetakDataMobil() di kelas MobilSport menggantikan metode dengan nama yang sama di kelas Mobil.
+* Memanggil Metode Kelas Induk: Mobil::cetakDataMobil() dipanggil terlebih dahulu untuk mencetak atribut yang diwarisi dari kelas Mobil (warna, jenis, transmisi).
+* Penambahan Fitur: Setelah memanggil metode kelas induk, metode cetakDataMobil() di MobilSport menambahkan logika untuk mencetak atribut tambahan (banyakBan dan statusTurbo).
 
-**Fungsi Main:**
+**Penggunaan Overriding di Fungsi main**
 ```
 int main() {
     MobilSport objSportUdin("Merah", "Sport", "Manual", 4, true);
@@ -61,3 +65,5 @@ int main() {
     return 0;
 }
 ```
+* Instansiasi Objek: objSportUdin adalah objek dari kelas MobilSport.
+* Pemanggilan Metode: Ketika objSportUdin.cetakDataMobil() dipanggil, metode cetakDataMobil() yang didefinisikan di MobilSport yang dijalankan, bukan metode cetakDataMobil() di Mobil. Hal ini karena metode tersebut di-override di MobilSport.
