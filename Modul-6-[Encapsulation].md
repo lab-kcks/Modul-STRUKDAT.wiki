@@ -9,7 +9,7 @@ Encapsulation dalam pemrograman berorientasi objek (OOP) adalah konsep untuk men
 > Source: https://scaler.com/topics/images/member-functions-in-encapsulation.webp
 
 ### Implementasi
-```
+```cpp
 class Segitiga {
   public:
     int alas;
@@ -27,11 +27,15 @@ Pada program di atas, variable alas dan tinggi dapat diakses dari class lain. Ma
 > NOTE: Encapsulation sering dikira sebagai data hiding. Namun, hal tersebut tidak sepenuhnya benar.
 > Encapsulation merujuk pada mengemas fields dan methods terkait menjadi satu. Hal ini dapat dimanfaatkan untuk data hiding, tetapi encapsulation itu sendiri bukan berarti data hiding.
 
+
+***
+
+
 ## Data Hiding 
 Data hiding adalah cara membatasi akses anggota data dengan menyembunyikan detail implementasi.
 
 ### Implementasi
-```
+```cpp
 class Segitiga {
   private:
     int alas;
