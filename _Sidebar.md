@@ -47,6 +47,8 @@ Modul 6
 * [Konsep Object-Oriented Programming](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BKonsep-Object-Oriented-Programming%5D)
 * [Class & Object](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BClass-and-Object%5D)
 * [Attribute Property and Method Behavior](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BAttribute-Property-and-Method-Behavior%5D)
+* [Constructor](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BConstructor%5D)
+* [Setter & Getter](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BSetter-&-Getter%5D)
 * [Encapsulation](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BEncapsulation%5D)
 * [Abstraction](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BAbstraction%5D)
 * [Polymorphism](https://github.com/lab-kcks/Modul-STRUKDAT/wiki/Modul-6-%5BPolymorphism%5D)
