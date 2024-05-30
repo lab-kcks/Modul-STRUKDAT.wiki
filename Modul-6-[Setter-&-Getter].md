@@ -66,7 +66,7 @@ int main() {
     return 0;
 }
 ```
-Dalam program ini, kita:
+Pada program ini, kita:
 - Membuat objek mhs dari kelas Mahasiswa menggunakan parameterized constructor.
 - Menggunakan setter untuk mengubah nilai nama dan nrp.
 - Menggunakan getter untuk mendapatkan nilai nama dan nrp yang telah diubah.
